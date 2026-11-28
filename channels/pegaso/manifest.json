@@ -1,5 +1,5 @@
 {
- "version": "1.0.22",
+ "version": "1.0.23",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2382,10 +2382,10 @@
   },
   {
    "path": "pack/locale",
-   "size": 53651738,
-   "crc32": 3734231339,
-   "sha256": "4b9ba830c58251b3f0353230b39984460ae3dcf85f9722da8f8dd8168e78cb6e",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.22/4b9ba830c58251b3f0353230b39984460ae3dcf85f9722da8f8dd8168e78cb6e.bin"
+   "size": 53660529,
+   "crc32": 202423638,
+   "sha256": "212891f48dcec8680279fe3242863caafa5995ffc668eb5f9ab7139784885648",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.23/212891f48dcec8680279fe3242863caafa5995ffc668eb5f9ab7139784885648.bin"
   },
   {
    "path": "pack/maps",
