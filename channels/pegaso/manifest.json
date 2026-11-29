@@ -1,5 +1,5 @@
 {
- "version": "1.0.26",
+ "version": "1.0.27",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -15,11 +15,14 @@
   "locales",
   "mark",
   "pack",
+  "screenshot",
+  "shadercache",
   "shop",
   "source",
   "source/RenderCore",
   "source/RenderCore/Shaders",
-  "syserr"
+  "syserr",
+  "upload"
  ],
  "files": [
   {
@@ -612,13 +615,6 @@
    "crc32": 2948659214,
    "sha256": "de60dcff2c97c2bfeb86c39bb97fbbd536bb4245a8bb5739935d16e9b8f53952",
    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.0/de60dcff2c97c2bfeb86c39bb97fbbd536bb4245a8bb5739935d16e9b8f53952.bin"
-  },
-  {
-   "path": "lib/inouttime_track",
-   "size": 8013,
-   "crc32": 2518896841,
-   "sha256": "049cccf6a2262e37ea93e546d899026eb058a789bbf5ae7e3cc0c1527a5f5b15",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.0/049cccf6a2262e37ea93e546d899026eb058a789bbf5ae7e3cc0c1527a5f5b15.bin"
   },
   {
    "path": "lib/keyword.pyc",
@@ -2338,10 +2334,10 @@
   },
   {
    "path": "metin2.cfg",
-   "size": 964,
-   "crc32": 3628246478,
-   "sha256": "57ec140f6afe177b52737374122f8fdc908b57348739c8e439fb4dbbb7a9f163",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.10/57ec140f6afe177b52737374122f8fdc908b57348739c8e439fb4dbbb7a9f163.bin",
+   "size": 985,
+   "crc32": 3396233826,
+   "sha256": "9f81e6a012aebae3c65984bd66866e79512b70c057b980650b5bfd419edfc99c",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.27/9f81e6a012aebae3c65984bd66866e79512b70c057b980650b5bfd419edfc99c.bin",
    "keep": true
   },
   {
@@ -2529,10 +2525,10 @@
   },
   {
    "path": "pack/yw_etc",
-   "size": 1882558624,
-   "crc32": 2804898716,
-   "sha256": "5150fe9da5b9e44014550b8977bc2250609bce7fab7453a6eb810e43bdf79d72",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.0/5150fe9da5b9e44014550b8977bc2250609bce7fab7453a6eb810e43bdf79d72.bin"
+   "size": 1882592640,
+   "crc32": 882140471,
+   "sha256": "c2e6cb85b2421394398978399589b563d1b0e9db2378ee84d5dd72e4ffa1dde0",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.27/c2e6cb85b2421394398978399589b563d1b0e9db2378ee84d5dd72e4ffa1dde0.bin"
   },
   {
    "path": "pack/yw_etc2",
@@ -2704,10 +2700,10 @@
   },
   {
    "path": "voicechat.cfg",
-   "size": 30,
-   "crc32": 3161004524,
-   "sha256": "36c26b8c0fa6a6c8221ccc99082d8980a75f1f1fc6ca1bcb9e22b6badc8513e8",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.4/36c26b8c0fa6a6c8221ccc99082d8980a75f1f1fc6ca1bcb9e22b6badc8513e8.bin",
+   "size": 33,
+   "crc32": 2929183268,
+   "sha256": "071f73d1aa97bd53843f0f0fbe346dcae420c93b696d70e5797a17960321a237",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.27/071f73d1aa97bd53843f0f0fbe346dcae420c93b696d70e5797a17960321a237.bin",
    "keep": true
   },
   {
