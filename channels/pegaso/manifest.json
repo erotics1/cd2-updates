@@ -1,5 +1,5 @@
 {
- "version": "1.0.31",
+ "version": "1.0.32",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2399,10 +2399,10 @@
   },
   {
    "path": "pack/root",
-   "size": 17996743,
-   "crc32": 695966639,
-   "sha256": "5b6bcf56af621dd1512f50a90dc8b8807b95d195b0651434364441a36f1d8f26",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.31/5b6bcf56af621dd1512f50a90dc8b8807b95d195b0651434364441a36f1d8f26.bin"
+   "size": 17998376,
+   "crc32": 1514651243,
+   "sha256": "5ed570b5d38771927d54e93a35b175a53f6245fc4a800b73ef70973f9a2fcd0b",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.32/5ed570b5d38771927d54e93a35b175a53f6245fc4a800b73ef70973f9a2fcd0b.bin"
   },
   {
    "path": "pack/saryong_chapter2",
@@ -2613,13 +2613,6 @@
    "crc32": 1375546085,
    "sha256": "108d7ee6d9f75067629577453c3cbdad807a7bdbbed838d8de8e558be645238b",
    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.0/108d7ee6d9f75067629577453c3cbdad807a7bdbbed838d8de8e558be645238b.bin"
-  },
-  {
-   "path": "shop/search_history.json",
-   "size": 322,
-   "crc32": 1623324449,
-   "sha256": "e5ecdbfbae4ac2db68803cf7ea6237b38856ac9f6544ba1b5fcdc51fb591994d",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.31/e5ecdbfbae4ac2db68803cf7ea6237b38856ac9f6544ba1b5fcdc51fb591994d.bin"
   },
   {
    "path": "source/RenderCore/Shaders/Atmosphere.hlsl",
