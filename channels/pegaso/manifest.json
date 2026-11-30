@@ -1,5 +1,5 @@
 {
- "version": "1.0.43",
+ "version": "1.0.44",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2342,10 +2342,10 @@
   },
   {
    "path": "Metin2Release_x64.exe",
-   "size": 12580864,
-   "crc32": 3976137351,
-   "sha256": "af7bd600543b602966cc3046fb4060192e85728f59ef05741771cb065bf89809",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.42/af7bd600543b602966cc3046fb4060192e85728f59ef05741771cb065bf89809.bin"
+   "size": 12583424,
+   "crc32": 2593772246,
+   "sha256": "d6c800e7014a8a57dcc2be9dce342106fc3b28cbd0b80276179e7c2248fecce9",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.44/d6c800e7014a8a57dcc2be9dce342106fc3b28cbd0b80276179e7c2248fecce9.bin"
   },
   {
    "path": "mouse.cfg",
@@ -2399,10 +2399,10 @@
   },
   {
    "path": "pack/root",
-   "size": 18021337,
-   "crc32": 755487698,
-   "sha256": "db4323aa51996b186aaa91104b45a18262d8f89dac5b579c0361e16a6839cea0",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.43/db4323aa51996b186aaa91104b45a18262d8f89dac5b579c0361e16a6839cea0.bin"
+   "size": 18044793,
+   "crc32": 461677976,
+   "sha256": "e4f18ca0d40fa4a89f4bf9e8197f5906170a78fb2cd55defc51cf76c67fccc60",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.44/e4f18ca0d40fa4a89f4bf9e8197f5906170a78fb2cd55defc51cf76c67fccc60.bin"
   },
   {
    "path": "pack/saryong_chapter2",
@@ -2483,10 +2483,10 @@
   },
   {
    "path": "pack/special_patch_common",
-   "size": 6818669,
-   "crc32": 2516299596,
-   "sha256": "f44ac32c6e900c2c553c922e8883d82d1694cc3382532d3883c64b0e1c9f6351",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.38/f44ac32c6e900c2c553c922e8883d82d1694cc3382532d3883c64b0e1c9f6351.bin"
+   "size": 6850608,
+   "crc32": 1683686753,
+   "sha256": "cf238ec188ce780006ffa5d7f23858b2b6d02f62d0e18350c4521591f71d7e29",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.44/cf238ec188ce780006ffa5d7f23858b2b6d02f62d0e18350c4521591f71d7e29.bin"
   },
   {
    "path": "pack/special_patch_ex",
