@@ -1,5 +1,5 @@
 {
- "version": "1.0.41",
+ "version": "1.0.42",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2343,9 +2343,9 @@
   {
    "path": "Metin2Release_x64.exe",
    "size": 12580864,
-   "crc32": 2533288380,
-   "sha256": "976f10da3b59b89b491210bdf9406f4006c004948ad937c1e5ef215db4c138c5",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.39/976f10da3b59b89b491210bdf9406f4006c004948ad937c1e5ef215db4c138c5.bin"
+   "crc32": 3976137351,
+   "sha256": "af7bd600543b602966cc3046fb4060192e85728f59ef05741771cb065bf89809",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.42/af7bd600543b602966cc3046fb4060192e85728f59ef05741771cb065bf89809.bin"
   },
   {
    "path": "mouse.cfg",
@@ -2399,10 +2399,10 @@
   },
   {
    "path": "pack/root",
-   "size": 18008111,
-   "crc32": 1354900429,
-   "sha256": "0d24ef0b356f672910e6aa535fd85540bf4ca75bb108313ed2f0d867c6f1f2ba",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.41/0d24ef0b356f672910e6aa535fd85540bf4ca75bb108313ed2f0d867c6f1f2ba.bin"
+   "size": 18020819,
+   "crc32": 547873405,
+   "sha256": "a47c1e48b67a4d6394ea98fb7a035b727d33f3fe660bb6cbfcbf6927c8bc373a",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.42/a47c1e48b67a4d6394ea98fb7a035b727d33f3fe660bb6cbfcbf6927c8bc373a.bin"
   },
   {
    "path": "pack/saryong_chapter2",
