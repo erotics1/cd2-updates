@@ -1,5 +1,5 @@
 {
- "version": "1.0.37",
+ "version": "1.0.38",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2483,10 +2483,10 @@
   },
   {
    "path": "pack/special_patch_common",
-   "size": 6303725,
-   "crc32": 2632860555,
-   "sha256": "2e061d70d669ba761b797a8f7c3f5b300d162eacec5364e8cae9075c6a38cb7d",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.37/2e061d70d669ba761b797a8f7c3f5b300d162eacec5364e8cae9075c6a38cb7d.bin"
+   "size": 6818669,
+   "crc32": 2516299596,
+   "sha256": "f44ac32c6e900c2c553c922e8883d82d1694cc3382532d3883c64b0e1c9f6351",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.38/f44ac32c6e900c2c553c922e8883d82d1694cc3382532d3883c64b0e1c9f6351.bin"
   },
   {
    "path": "pack/special_patch_ex",
