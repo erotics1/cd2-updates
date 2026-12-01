@@ -1,5 +1,5 @@
 {
- "version": "1.0.60",
+ "version": "1.0.61",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2375,10 +2375,10 @@
   },
   {
    "path": "pack/locale",
-   "size": 53660491,
-   "crc32": 62205010,
-   "sha256": "757d2e4bcecb238a32f6a1d36ddb5bbafef5cbad97aa1cbe36fc8b7f4af8ad83",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.60/757d2e4bcecb238a32f6a1d36ddb5bbafef5cbad97aa1cbe36fc8b7f4af8ad83.bin"
+   "size": 53660660,
+   "crc32": 3847191088,
+   "sha256": "151305f888b2674491522554945e4a6d9ecef683ef9211f3fd7f4a8f7eb50411",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.61/151305f888b2674491522554945e4a6d9ecef683ef9211f3fd7f4a8f7eb50411.bin"
   },
   {
    "path": "pack/maps",
@@ -2396,10 +2396,10 @@
   },
   {
    "path": "pack/root",
-   "size": 18067624,
-   "crc32": 3433164204,
-   "sha256": "d21b2b66c0f86bfc5115750d9f00d54bdbfd784a121b1d8b7fedbec2c103dc7b",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.60/d21b2b66c0f86bfc5115750d9f00d54bdbfd784a121b1d8b7fedbec2c103dc7b.bin"
+   "size": 18067960,
+   "crc32": 4039927671,
+   "sha256": "12a46c770b5e084ad5520195e65ea518238333f0da55dd7a730ed8c46d7a29b7",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.61/12a46c770b5e084ad5520195e65ea518238333f0da55dd7a730ed8c46d7a29b7.bin"
   },
   {
    "path": "pack/saryong_chapter2",
@@ -2610,6 +2610,13 @@
    "crc32": 1375546085,
    "sha256": "108d7ee6d9f75067629577453c3cbdad807a7bdbbed838d8de8e558be645238b",
    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.0/108d7ee6d9f75067629577453c3cbdad807a7bdbbed838d8de8e558be645238b.bin"
+  },
+  {
+   "path": "shop/notifications_Er0T1c.json",
+   "size": 74,
+   "crc32": 2912233839,
+   "sha256": "ae1ffebbb080ddb1a93a2df1fe0fbc5cef6e6fc3829c448c44a29c922726b468",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.61/ae1ffebbb080ddb1a93a2df1fe0fbc5cef6e6fc3829c448c44a29c922726b468.bin"
   },
   {
    "path": "shop/price_history_hash.json",
