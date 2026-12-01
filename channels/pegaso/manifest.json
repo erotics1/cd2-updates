@@ -1,5 +1,5 @@
 {
- "version": "1.0.55",
+ "version": "1.0.56",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -15,14 +15,11 @@
   "locales",
   "mark",
   "pack",
-  "screenshot",
-  "shadercache",
   "shop",
   "source",
   "source/RenderCore",
   "source/RenderCore/Shaders",
-  "syserr",
-  "upload"
+  "syserr"
  ],
  "files": [
   {
@@ -2343,9 +2340,9 @@
   {
    "path": "Metin2Release_x64.exe",
    "size": 12643328,
-   "crc32": 2862633257,
-   "sha256": "61f7253897d787f2b39d1d3de4c24d24c4787e8e1bcb88cea9e633bec578a94a",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.54/61f7253897d787f2b39d1d3de4c24d24c4787e8e1bcb88cea9e633bec578a94a.bin"
+   "crc32": 307042603,
+   "sha256": "f27222cfbc7d158fd3e6d84d0476374b4206c1bbb315f13c0e7f94e28032a823",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.56/f27222cfbc7d158fd3e6d84d0476374b4206c1bbb315f13c0e7f94e28032a823.bin"
   },
   {
    "path": "mouse.cfg",
@@ -2378,10 +2375,10 @@
   },
   {
    "path": "pack/locale",
-   "size": 53660422,
-   "crc32": 449132408,
-   "sha256": "49a29aef1d179524aaf9d72086901b2892933bd81319a14cc9fe0ef0233f3752",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.48/49a29aef1d179524aaf9d72086901b2892933bd81319a14cc9fe0ef0233f3752.bin"
+   "size": 53660379,
+   "crc32": 2739510326,
+   "sha256": "96c0e3548dd01f5925044f76ad026efeda606c557988c0e257f56e3722a3a44c",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.56/96c0e3548dd01f5925044f76ad026efeda606c557988c0e257f56e3722a3a44c.bin"
   },
   {
    "path": "pack/maps",
@@ -2399,10 +2396,10 @@
   },
   {
    "path": "pack/root",
-   "size": 18063585,
-   "crc32": 494545194,
-   "sha256": "9e5792c524acc7fa8522b9e766dcfa879a67502a89eb0de036555b4821414588",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.55/9e5792c524acc7fa8522b9e766dcfa879a67502a89eb0de036555b4821414588.bin"
+   "size": 18063894,
+   "crc32": 2935823750,
+   "sha256": "a4e2910b01077dcb35d5a81e5108706858433581816f29f40cceccde1a3a01b7",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.56/a4e2910b01077dcb35d5a81e5108706858433581816f29f40cceccde1a3a01b7.bin"
   },
   {
    "path": "pack/saryong_chapter2",
