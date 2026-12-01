@@ -1,5 +1,5 @@
 {
- "version": "1.0.48",
+ "version": "1.0.49",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2399,10 +2399,10 @@
   },
   {
    "path": "pack/root",
-   "size": 18048619,
-   "crc32": 3004215901,
-   "sha256": "62885a18c2c65ef2a6f68f78c4287f09ef7905671b7755ef15aa0e6917e48831",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.46/62885a18c2c65ef2a6f68f78c4287f09ef7905671b7755ef15aa0e6917e48831.bin"
+   "size": 18051200,
+   "crc32": 2835247134,
+   "sha256": "d73ff8cecca6ab3cb70d374960c4d0eb14881c992164f1b87f125bbeda60b0d2",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.49/d73ff8cecca6ab3cb70d374960c4d0eb14881c992164f1b87f125bbeda60b0d2.bin"
   },
   {
    "path": "pack/saryong_chapter2",
