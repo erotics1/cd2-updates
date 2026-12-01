@@ -1,5 +1,5 @@
 {
- "version": "1.0.61",
+ "version": "1.0.62",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2376,9 +2376,9 @@
   {
    "path": "pack/locale",
    "size": 53660660,
-   "crc32": 3847191088,
-   "sha256": "151305f888b2674491522554945e4a6d9ecef683ef9211f3fd7f4a8f7eb50411",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.61/151305f888b2674491522554945e4a6d9ecef683ef9211f3fd7f4a8f7eb50411.bin"
+   "crc32": 3588073116,
+   "sha256": "8afd4a975c6b19c28c7455df75d8a3e4229e1665fe4ab09ec79f769388e61542",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.62/8afd4a975c6b19c28c7455df75d8a3e4229e1665fe4ab09ec79f769388e61542.bin"
   },
   {
    "path": "pack/maps",
@@ -2396,10 +2396,10 @@
   },
   {
    "path": "pack/root",
-   "size": 18067960,
-   "crc32": 4039927671,
-   "sha256": "12a46c770b5e084ad5520195e65ea518238333f0da55dd7a730ed8c46d7a29b7",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.61/12a46c770b5e084ad5520195e65ea518238333f0da55dd7a730ed8c46d7a29b7.bin"
+   "size": 18068456,
+   "crc32": 1530304967,
+   "sha256": "5c433d0cbf73e2aabfc0aacb277b473e4233e4a655ae629abb5e5fdf3f796efa",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.62/5c433d0cbf73e2aabfc0aacb277b473e4233e4a655ae629abb5e5fdf3f796efa.bin"
   },
   {
    "path": "pack/saryong_chapter2",
@@ -2610,13 +2610,6 @@
    "crc32": 1375546085,
    "sha256": "108d7ee6d9f75067629577453c3cbdad807a7bdbbed838d8de8e558be645238b",
    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.0/108d7ee6d9f75067629577453c3cbdad807a7bdbbed838d8de8e558be645238b.bin"
-  },
-  {
-   "path": "shop/notifications_Er0T1c.json",
-   "size": 74,
-   "crc32": 2912233839,
-   "sha256": "ae1ffebbb080ddb1a93a2df1fe0fbc5cef6e6fc3829c448c44a29c922726b468",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.61/ae1ffebbb080ddb1a93a2df1fe0fbc5cef6e6fc3829c448c44a29c922726b468.bin"
   },
   {
    "path": "shop/price_history_hash.json",
