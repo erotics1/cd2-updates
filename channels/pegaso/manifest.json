@@ -1,5 +1,5 @@
 {
- "version": "1.0.62",
+ "version": "1.0.63",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2375,10 +2375,10 @@
   },
   {
    "path": "pack/locale",
-   "size": 53660660,
-   "crc32": 3588073116,
-   "sha256": "8afd4a975c6b19c28c7455df75d8a3e4229e1665fe4ab09ec79f769388e61542",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.62/8afd4a975c6b19c28c7455df75d8a3e4229e1665fe4ab09ec79f769388e61542.bin"
+   "size": 53663268,
+   "crc32": 574447813,
+   "sha256": "0b9b0d0bd43a6123589ce6c30f5ad4af59bf272401e72571857dda9b40bb26fa",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.63/0b9b0d0bd43a6123589ce6c30f5ad4af59bf272401e72571857dda9b40bb26fa.bin"
   },
   {
    "path": "pack/maps",
@@ -2397,9 +2397,9 @@
   {
    "path": "pack/root",
    "size": 18068456,
-   "crc32": 1530304967,
-   "sha256": "5c433d0cbf73e2aabfc0aacb277b473e4233e4a655ae629abb5e5fdf3f796efa",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.62/5c433d0cbf73e2aabfc0aacb277b473e4233e4a655ae629abb5e5fdf3f796efa.bin"
+   "crc32": 3673201551,
+   "sha256": "8fd8ec2adcd2f71db606e5a959cd271d3539fc7332bbb7940d1b8394c273e069",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.63/8fd8ec2adcd2f71db606e5a959cd271d3539fc7332bbb7940d1b8394c273e069.bin"
   },
   {
    "path": "pack/saryong_chapter2",
