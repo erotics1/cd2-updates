@@ -1,5 +1,5 @@
 {
- "version": "1.0.64",
+ "version": "1.0.65",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2339,10 +2339,10 @@
   },
   {
    "path": "Metin2Release_x64.exe",
-   "size": 12643328,
-   "crc32": 307042603,
-   "sha256": "f27222cfbc7d158fd3e6d84d0476374b4206c1bbb315f13c0e7f94e28032a823",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.56/f27222cfbc7d158fd3e6d84d0476374b4206c1bbb315f13c0e7f94e28032a823.bin"
+   "size": 12651520,
+   "crc32": 2955974277,
+   "sha256": "05c7646eb2d639f90714bd00d3373694bcf747840e1274bee065c614fbf14060",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.65/05c7646eb2d639f90714bd00d3373694bcf747840e1274bee065c614fbf14060.bin"
   },
   {
    "path": "mouse.cfg",
