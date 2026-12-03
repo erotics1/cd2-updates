@@ -1,5 +1,5 @@
 {
- "version": "1.0.71",
+ "version": "1.0.72",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2396,10 +2396,10 @@
   },
   {
    "path": "pack/root",
-   "size": 18082295,
-   "crc32": 1157733315,
-   "sha256": "cf0997b107aec8a1549dc90f6cad04335d1f1455a11869bf94878ff2ea2c7dca",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.67/cf0997b107aec8a1549dc90f6cad04335d1f1455a11869bf94878ff2ea2c7dca.bin"
+   "size": 18085292,
+   "crc32": 1137972909,
+   "sha256": "18986ab2207a7daa7d163d74e922babb0f0a4e5b0377b7c61a89e5c69e8fb97e",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.72/18986ab2207a7daa7d163d74e922babb0f0a4e5b0377b7c61a89e5c69e8fb97e.bin"
   },
   {
    "path": "pack/saryong_chapter2",
@@ -2424,10 +2424,10 @@
   },
   {
    "path": "pack/saryong_costume2",
-   "size": 418268165,
-   "crc32": 2509836389,
-   "sha256": "d5a427c4303f5d25820ec8c71dce1f48429473bf145b3cbfa9e9f9e3e61c1661",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.15/d5a427c4303f5d25820ec8c71dce1f48429473bf145b3cbfa9e9f9e3e61c1661.bin"
+   "size": 418268373,
+   "crc32": 171707264,
+   "sha256": "8def79f65d7bb171bb4aebf9ba41332a5ab20cbbdf5e22a476655e52f87a13ce",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.72/8def79f65d7bb171bb4aebf9ba41332a5ab20cbbdf5e22a476655e52f87a13ce.bin"
   },
   {
    "path": "pack/saryong_effect",
@@ -2522,10 +2522,10 @@
   },
   {
    "path": "pack/yw_etc",
-   "size": 2033113376,
-   "crc32": 2826649617,
-   "sha256": "2f168fb33bc235d443b9e8affb59cedcbeea156748e5c623b02448c38575939a",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.71/2f168fb33bc235d443b9e8affb59cedcbeea156748e5c623b02448c38575939a.bin"
+   "size": 2033113268,
+   "crc32": 3873904875,
+   "sha256": "3a2ca136cc3864166a70ad20e2f246d5ca237974d471528a5ed326edc4855b92",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.72/3a2ca136cc3864166a70ad20e2f246d5ca237974d471528a5ed326edc4855b92.bin"
   },
   {
    "path": "pack/yw_etc2",
