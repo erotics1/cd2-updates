@@ -1,5 +1,5 @@
 {
- "version": "1.0.72",
+ "version": "1.0.73",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2339,10 +2339,10 @@
   },
   {
    "path": "Metin2Release_x64.exe",
-   "size": 12650496,
-   "crc32": 618753443,
-   "sha256": "82674ef06d04e822360b7fa3072533d358c6f8e0f58ba3748cde8731f0707b41",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.68/82674ef06d04e822360b7fa3072533d358c6f8e0f58ba3748cde8731f0707b41.bin"
+   "size": 12668416,
+   "crc32": 246428674,
+   "sha256": "422ca0f5a37c33f28661e22d1281714e2a68da7b2ec39b93629ac730a261e120",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.73/422ca0f5a37c33f28661e22d1281714e2a68da7b2ec39b93629ac730a261e120.bin"
   },
   {
    "path": "mouse.cfg",
@@ -2396,10 +2396,10 @@
   },
   {
    "path": "pack/root",
-   "size": 18085292,
-   "crc32": 1137972909,
-   "sha256": "18986ab2207a7daa7d163d74e922babb0f0a4e5b0377b7c61a89e5c69e8fb97e",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.72/18986ab2207a7daa7d163d74e922babb0f0a4e5b0377b7c61a89e5c69e8fb97e.bin"
+   "size": 18122028,
+   "crc32": 1782751242,
+   "sha256": "042606ad0c0ddb7ab7297a8d0593ae2baaf12623c5b5735b9bdae55a76dd4c3b",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.73/042606ad0c0ddb7ab7297a8d0593ae2baaf12623c5b5735b9bdae55a76dd4c3b.bin"
   },
   {
    "path": "pack/saryong_chapter2",
@@ -2620,10 +2620,10 @@
   },
   {
    "path": "shop/price_history_vnum.json",
-   "size": 67,
-   "crc32": 2342290422,
-   "sha256": "6bce70e479ead191a936af6e76700ac60e1661e5002493108e1c3d609bc69089",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.53/6bce70e479ead191a936af6e76700ac60e1661e5002493108e1c3d609bc69089.bin"
+   "size": 130,
+   "crc32": 1341913746,
+   "sha256": "d924841a8bb5dfbc0327b97ea973665f163fcd8ce9a0f21698939bff208cdc86",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.73/d924841a8bb5dfbc0327b97ea973665f163fcd8ce9a0f21698939bff208cdc86.bin"
   },
   {
    "path": "source/RenderCore/Shaders/Atmosphere.hlsl",
