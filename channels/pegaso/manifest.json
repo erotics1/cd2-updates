@@ -1,5 +1,5 @@
 {
- "version": "1.0.125",
+ "version": "1.0.126",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2341,14 +2341,14 @@
   },
   {
    "path": "Metin2Release_x64.exe",
-   "size": 12706304,
-   "crc32": 3995626292,
-   "sha256": "5bf0821fbfc2a577181517e0268cfe82ad59c45382d1b2d4be0ad7bfc895a3de",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.122/5bf0821fbfc2a577181517e0268cfe82ad59c45382d1b2d4be0ad7bfc895a3de.bin",
+   "size": 12706816,
+   "crc32": 114475078,
+   "sha256": "bf073cafdba6e25ade57ba7060fedb791aac47c2252b60c5cc8347f69526df45",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.126/bf073cafdba6e25ade57ba7060fedb791aac47c2252b60c5cc8347f69526df45.bin",
    "blocks": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.122/5bf0821fbfc2a577181517e0268cfe82ad59c45382d1b2d4be0ad7bfc895a3de.blocks.json",
-    "size": 429,
-    "sha256": "d65038ec6334f472b09134a0441702ab6351af43aea4430deaaa42afbc0d6079"
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.126/bf073cafdba6e25ade57ba7060fedb791aac47c2252b60c5cc8347f69526df45.blocks.json",
+    "size": 472,
+    "sha256": "cc01a54e2958e35e2241934a0a333951b59fe682ffc6003a04cf5f797de7cbd4"
    }
   },
   {
@@ -2879,10 +2879,10 @@
   },
   {
    "path": "voice_chat_core_Release_x64.dll",
-   "size": 1262592,
-   "crc32": 1202145430,
-   "sha256": "872fa059288a31a0dee4b13a37f53a1e300b1652d9b923036a8955c6be44a098",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.7/872fa059288a31a0dee4b13a37f53a1e300b1652d9b923036a8955c6be44a098.bin"
+   "size": 1267712,
+   "crc32": 597787372,
+   "sha256": "e41228cb15ff54589ac60b745db2bffd8cf0d693e530aa3c4346bac2f9447bd3",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.126/e41228cb15ff54589ac60b745db2bffd8cf0d693e530aa3c4346bac2f9447bd3.bin"
   },
   {
    "path": "voicechat.cfg",
