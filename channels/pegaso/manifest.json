@@ -1,5 +1,5 @@
 {
- "version": "1.0.119",
+ "version": "1.0.120",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2342,13 +2342,13 @@
   {
    "path": "Metin2Release_x64.exe",
    "size": 12705792,
-   "crc32": 3651296442,
-   "sha256": "aaeaf8ee85747ed92f3bd4c78bcd2657a014180871e1e0c65c366d2b8d754914",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.119/aaeaf8ee85747ed92f3bd4c78bcd2657a014180871e1e0c65c366d2b8d754914.bin",
+   "crc32": 2378179922,
+   "sha256": "6d07fcbbb7acf28d926117ddec59c506cfea4be59be9829f1d892ca6d93b80a8",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.120/6d07fcbbb7acf28d926117ddec59c506cfea4be59be9829f1d892ca6d93b80a8.bin",
    "blocks": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.119/aaeaf8ee85747ed92f3bd4c78bcd2657a014180871e1e0c65c366d2b8d754914.blocks.json",
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.120/6d07fcbbb7acf28d926117ddec59c506cfea4be59be9829f1d892ca6d93b80a8.blocks.json",
     "size": 384,
-    "sha256": "89076c180482c2a86bccb4ddf8de8653b1c57c552af3947ca473d58abb171d67"
+    "sha256": "48d32080ffc4a98644fff9bc4e143caac66a77154f10fc9c74f428102648ebbe"
    }
   },
   {
