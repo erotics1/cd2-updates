@@ -1,5 +1,5 @@
 {
- "version": "1.0.230",
+ "version": "1.0.231",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2655,10 +2655,10 @@
   },
   {
    "path": "pack/textureset",
-   "size": 85810,
-   "crc32": 2781849670,
-   "sha256": "ce9e981a2d1e810e1f6cb5edc13f93229839a982c1dbe1ba68ac2225f55fa0cb",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.230/ce9e981a2d1e810e1f6cb5edc13f93229839a982c1dbe1ba68ac2225f55fa0cb.bin"
+   "size": 87394,
+   "crc32": 1578320255,
+   "sha256": "6df1204449100ea999bee16560f5111c57139b1476240f3d03b0abc4b5d12377",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.231/6df1204449100ea999bee16560f5111c57139b1476240f3d03b0abc4b5d12377.bin"
   },
   {
    "path": "pack/yw_effect",
