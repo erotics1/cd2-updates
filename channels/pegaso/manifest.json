@@ -1,5 +1,5 @@
 {
- "version": "1.0.251",
+ "version": "1.0.252",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2514,14 +2514,28 @@
   },
   {
    "path": "pack/saryong_costume2",
-   "size": 418271137,
-   "crc32": 1041288274,
-   "sha256": "27d48f813cb62416052acbf382e5b05ae4b92c5a0a6006d77bf345d07ea27c70",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.88/27d48f813cb62416052acbf382e5b05ae4b92c5a0a6006d77bf345d07ea27c70.bin",
+   "size": 418740101,
+   "crc32": 4171649081,
+   "sha256": "47af152237a4c593248fcac223a005714cc17289bfdf78871a3fbc46ec1125e1",
    "blocks": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.88/27d48f813cb62416052acbf382e5b05ae4b92c5a0a6006d77bf345d07ea27c70.blocks.json",
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.252/47af152237a4c593248fcac223a005714cc17289bfdf78871a3fbc46ec1125e1.blocks.json",
     "size": 13526,
-    "sha256": "9b4bfe367080baa2867ee90556150411923f99d3d1b1611555438066c5430a43"
+    "sha256": "de1a94d70b09ff8d621297efd33af833d02d61edacdfe0933edc6c63321bfaa8"
+   },
+   "patch": {
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.252/47af152237a4c593248fcac223a005714cc17289bfdf78871a3fbc46ec1125e1.patch.bin",
+    "size": 2088217,
+    "sha256": "e2c9783ee5431be6cf180ab91bc807342ad9d2b6a77ca9f05243a8b3fc7edcef",
+    "base": {
+     "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.88/27d48f813cb62416052acbf382e5b05ae4b92c5a0a6006d77bf345d07ea27c70.bin",
+     "size": 418271137,
+     "sha256": "27d48f813cb62416052acbf382e5b05ae4b92c5a0a6006d77bf345d07ea27c70",
+     "blocks": {
+      "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.88/27d48f813cb62416052acbf382e5b05ae4b92c5a0a6006d77bf345d07ea27c70.blocks.json",
+      "size": 13526,
+      "sha256": "9b4bfe367080baa2867ee90556150411923f99d3d1b1611555438066c5430a43"
+     }
+    }
    }
   },
   {
