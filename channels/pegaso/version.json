@@ -1,13 +1,13 @@
 {
- "version": "1.0.252",
- "manifest_url": "https://raw.githubusercontent.com/erotics1/cd2-updates/main/channels/pegaso/manifests/51cdcd39883aeace0fbb1b7ef96219e9cd44c244713c97d2f962b3d470dd7aec.json",
- "manifest_sha256": "51cdcd39883aeace0fbb1b7ef96219e9cd44c244713c97d2f962b3d470dd7aec",
+ "version": "1.0.253",
+ "manifest_url": "https://raw.githubusercontent.com/erotics1/cd2-updates/main/channels/pegaso/manifests/22a00865ab968f992c73085e9302224e7b61dd764d17287a5d33ae3c70cf1fc0.json",
+ "manifest_sha256": "22a00865ab968f992c73085e9302224e7b61dd764d17287a5d33ae3c70cf1fc0",
  "launcher": {
-  "version": "1.3.13",
-  "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-launcher-1.3.13/PegasoLauncher.exe",
-  "size": 70801238,
-  "sha256": "bc5024e190a91c416cce91a015da6b8f1a9464092f9a1ddc097b88484b0c2f01"
+  "version": "1.3.14",
+  "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-launcher-1.3.14/PegasoLauncher.exe",
+  "size": 74520241,
+  "sha256": "88ca9605eab57fa7f38d75194c2c3dd65fb0663cdff3ce58f45e16c54070af09"
  },
- "signed": "eyJ2ZXJzaW9uIjoiMS4wLjI1MiIsIm1hbmlmZXN0X3VybCI6Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9lcm90aWNzMS9jZDItdXBkYXRlcy9tYWluL2NoYW5uZWxzL3BlZ2Fzby9tYW5pZmVzdHMvNTFjZGNkMzk4ODNhZWFjZTBmYmIxYjdlZjk2MjE5ZTljZDQ0YzI0NDcxM2M5N2QyZjk2MmIzZDQ3MGRkN2FlYy5qc29uIiwibWFuaWZlc3Rfc2hhMjU2IjoiNTFjZGNkMzk4ODNhZWFjZTBmYmIxYjdlZjk2MjE5ZTljZDQ0YzI0NDcxM2M5N2QyZjk2MmIzZDQ3MGRkN2FlYyIsImxhdW5jaGVyIjp7InZlcnNpb24iOiIxLjMuMTMiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vZXJvdGljczEvY2QyLXVwZGF0ZXMvcmVsZWFzZXMvZG93bmxvYWQvcGVnYXNvLWxhdW5jaGVyLTEuMy4xMy9QZWdhc29MYXVuY2hlci5leGUiLCJzaXplIjo3MDgwMTIzOCwic2hhMjU2IjoiYmM1MDI0ZTE5MGE5MWM0MTZjY2U5MWEwMTVkYTZiOGYxYTk0NjQwOTJmOWExZGRjMDk3Yjg4NDg0YjBjMmYwMSJ9fQ==",
- "signature": "MEUCIQDGsC1NL8hJZTgQyP/qThNWTJYGUSLylaP/ByVhR115iwIgODb1VQlF7mY6WiAM+MhHyGDLqHZKJIxRZ6/shxEnFU4="
+ "signed": "eyJ2ZXJzaW9uIjoiMS4wLjI1MyIsIm1hbmlmZXN0X3VybCI6Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9lcm90aWNzMS9jZDItdXBkYXRlcy9tYWluL2NoYW5uZWxzL3BlZ2Fzby9tYW5pZmVzdHMvMjJhMDA4NjVhYjk2OGY5OTJjNzMwODVlOTMwMjIyNGU3YjYxZGQ3NjRkMTcyODdhNWQzM2FlM2M3MGNmMWZjMC5qc29uIiwibWFuaWZlc3Rfc2hhMjU2IjoiMjJhMDA4NjVhYjk2OGY5OTJjNzMwODVlOTMwMjIyNGU3YjYxZGQ3NjRkMTcyODdhNWQzM2FlM2M3MGNmMWZjMCIsImxhdW5jaGVyIjp7InZlcnNpb24iOiIxLjMuMTQiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vZXJvdGljczEvY2QyLXVwZGF0ZXMvcmVsZWFzZXMvZG93bmxvYWQvcGVnYXNvLWxhdW5jaGVyLTEuMy4xNC9QZWdhc29MYXVuY2hlci5leGUiLCJzaXplIjo3NDUyMDI0MSwic2hhMjU2IjoiODhjYTk2MDVlYWI1N2ZhN2YzOGQ3NTE5NGMyYzNkZDY1ZmIwNjYzY2RmZjNjZTU4ZjQ1ZTE2YzU0MDcwYWYwOSJ9fQ==",
+ "signature": "MEUCIQDD8/+STiA/iFPJVzAn+th/yooIxsUeCZQXpOL6pyqTqgIgcx50mWN19mpq1cjUHBEzfp93nZmC4H1xArO/CoeDdGI="
 }
