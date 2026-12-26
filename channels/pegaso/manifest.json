@@ -1,5 +1,5 @@
 {
- "version": "1.0.273",
+ "version": "1.0.274",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2769,10 +2769,15 @@
   },
   {
    "path": "pack/yw_npc_mount",
-   "size": 19584271,
-   "crc32": 4133241115,
-   "sha256": "4d588fc30c06b95acc4dc5b20d7e7a2c70c428d1336a5ee02f971ae9f4d2054e",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.0/4d588fc30c06b95acc4dc5b20d7e7a2c70c428d1336a5ee02f971ae9f4d2054e.bin"
+   "size": 19751477,
+   "crc32": 1093662152,
+   "sha256": "8546b3da7fff1a55e25ca8554e16ee7e1bb15206f587cc3d1b1a97b22e2b9378",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.274/8546b3da7fff1a55e25ca8554e16ee7e1bb15206f587cc3d1b1a97b22e2b9378.bin",
+   "blocks": {
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.274/8546b3da7fff1a55e25ca8554e16ee7e1bb15206f587cc3d1b1a97b22e2b9378.blocks.json",
+    "size": 827,
+    "sha256": "63281a805a52cbf8e7117232383be6c08e131f95300754e9e44fecf6ad599adc"
+   }
   },
   {
    "path": "pack/yw_npc_pet",
