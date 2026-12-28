@@ -1,5 +1,5 @@
 {
- "version": "1.0.294",
+ "version": "1.0.295",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2352,14 +2352,14 @@
   },
   {
    "path": "Metin2Release_x64.exe",
-   "size": 12972544,
-   "crc32": 1670147949,
-   "sha256": "c525b8beca3bec0835e11b921c61dbdf036370bdd46a7900cd96f3e105e7c6bc",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.294/c525b8beca3bec0835e11b921c61dbdf036370bdd46a7900cd96f3e105e7c6bc.bin",
+   "size": 12973056,
+   "crc32": 4275236833,
+   "sha256": "cab411bd0d13c319defe1ca79395616185b26d78c854af7f5aa6d8d56f045205",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.295/cab411bd0d13c319defe1ca79395616185b26d78c854af7f5aa6d8d56f045205.bin",
    "blocks": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.294/c525b8beca3bec0835e11b921c61dbdf036370bdd46a7900cd96f3e105e7c6bc.blocks.json",
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.295/cab411bd0d13c319defe1ca79395616185b26d78c854af7f5aa6d8d56f045205.blocks.json",
     "size": 340,
-    "sha256": "9276ef6fe69a1f7d4c72b95a3bfec1884ce2e6c362ee582e5e8ccc63a0d99433"
+    "sha256": "d710329569eb4a7e3f596ea982d1e56c1a37b35fc967b3a02a9692a532f301cf"
    }
   },
   {
@@ -2379,18 +2379,18 @@
   },
   {
    "path": "pack/anka2",
-   "size": 754584812,
-   "crc32": 3365282558,
-   "sha256": "92b55ba448141e8be7dfe1fc9b875509ab259112dbc61558db630d1ae4c3f7d4",
+   "size": 757817162,
+   "crc32": 1405258551,
+   "sha256": "a6480bd9f2aab8c9456a00c07d1d519b409cf1cc03a2ca27337eedc67fe349fb",
    "blocks": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.294/92b55ba448141e8be7dfe1fc9b875509ab259112dbc61558db630d1ae4c3f7d4.blocks.json",
-    "size": 26807,
-    "sha256": "59277aa5fb6d475e4f9f02a687fa47a7a3181338371e8017cd33f74ae7377410"
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.295/a6480bd9f2aab8c9456a00c07d1d519b409cf1cc03a2ca27337eedc67fe349fb.blocks.json",
+    "size": 26941,
+    "sha256": "370c423e0499fccaf6acd731cfcf1226b17669493268a45321d750c4c57bbb3b"
    },
    "patch": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.294/92b55ba448141e8be7dfe1fc9b875509ab259112dbc61558db630d1ae4c3f7d4.patch.bin",
-    "size": 112341373,
-    "sha256": "51feb63d0b265ea33acadbce1b152151f6e46bbba5509331a5d24ec96e0377e4",
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.295/a6480bd9f2aab8c9456a00c07d1d519b409cf1cc03a2ca27337eedc67fe349fb.patch.bin",
+    "size": 115573723,
+    "sha256": "97753e45e057c38bd01ee069dd388b3163babd0180444128c30b404227c0b506",
     "base": {
      "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.287/2fd7a5bb32295bfd2a71de9e71439532aa77184703a2dbb74ea4c6121e4a1453.bin",
      "size": 665825895,
@@ -2509,14 +2509,14 @@
   },
   {
    "path": "pack/root",
-   "size": 54254590,
-   "crc32": 2198661767,
-   "sha256": "2b440c560e39467791b363f7b412956ead4e978a2aee51087c31fbe3d1edf776",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.294/2b440c560e39467791b363f7b412956ead4e978a2aee51087c31fbe3d1edf776.bin",
+   "size": 54254921,
+   "crc32": 2270421520,
+   "sha256": "09e5d24dc07e15f2c7a07f1fdd7407f5434f0e2dc493c671b51391b85c256cce",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.295/09e5d24dc07e15f2c7a07f1fdd7407f5434f0e2dc493c671b51391b85c256cce.bin",
    "blocks": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.294/2b440c560e39467791b363f7b412956ead4e978a2aee51087c31fbe3d1edf776.blocks.json",
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.295/09e5d24dc07e15f2c7a07f1fdd7407f5434f0e2dc493c671b51391b85c256cce.blocks.json",
     "size": 1985,
-    "sha256": "f225996b5ceb0a7b55fb4263cc21f8bdb6737fe6f806d7dc64fabbdbe3723dfd"
+    "sha256": "eb683be156a948553c2ef445c42f2d91df43f1725f59e6fd3b3b01419fbf6cdb"
    }
   },
   {
