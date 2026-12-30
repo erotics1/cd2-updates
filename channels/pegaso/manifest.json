@@ -1,5 +1,5 @@
 {
- "version": "1.0.308",
+ "version": "1.0.309",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2352,14 +2352,14 @@
   },
   {
    "path": "Metin2Release_x64.exe",
-   "size": 12989952,
-   "crc32": 1470439807,
-   "sha256": "2e37714c7817a347867014de4d2282bab7bd35f77fb6848227a80edcd24aa019",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.308/2e37714c7817a347867014de4d2282bab7bd35f77fb6848227a80edcd24aa019.bin",
+   "size": 12992512,
+   "crc32": 1566016018,
+   "sha256": "849444fe062a713ff0c31e770c65127324ac232a50a35ef55ad651f1b05fc247",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.309/849444fe062a713ff0c31e770c65127324ac232a50a35ef55ad651f1b05fc247.bin",
    "blocks": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.308/2e37714c7817a347867014de4d2282bab7bd35f77fb6848227a80edcd24aa019.blocks.json",
-    "size": 385,
-    "sha256": "963c8c596d067dcff1947c658717f480f0645054610d34af428fe31cbd34679d"
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.309/849444fe062a713ff0c31e770c65127324ac232a50a35ef55ad651f1b05fc247.blocks.json",
+    "size": 384,
+    "sha256": "f814c02534c955f1d529aac1514404e71d83c7eed1d073cd9a8f3807c648b043"
    }
   },
   {
@@ -2379,18 +2379,18 @@
   },
   {
    "path": "pack/anka2",
-   "size": 758863146,
-   "crc32": 1026294011,
-   "sha256": "260afb36ce21a0a8c6d3c4b8562992f8270df3f474cf9d1a5f41d1c388616e54",
+   "size": 760480485,
+   "crc32": 3933383933,
+   "sha256": "1ffdfce5d85f01dc4efa3f2b5de298b01c83e99f8f620828840603a779025909",
    "blocks": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.304/260afb36ce21a0a8c6d3c4b8562992f8270df3f474cf9d1a5f41d1c388616e54.blocks.json",
-    "size": 27029,
-    "sha256": "9f3fa25eb56eda8b660c198eeac7d294f094769821e576c7f3f464d204e7e62c"
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.309/1ffdfce5d85f01dc4efa3f2b5de298b01c83e99f8f620828840603a779025909.blocks.json",
+    "size": 27074,
+    "sha256": "fccf38bfa02b5138a80742f56466139fa4781588d7854714b1077b1b14552663"
    },
    "patch": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.304/260afb36ce21a0a8c6d3c4b8562992f8270df3f474cf9d1a5f41d1c388616e54.patch.bin",
-    "size": 116619707,
-    "sha256": "72cff473a5d610c84accc7f50bd3ac68d4b555f47c75c3c0a54f3ec098dcbe34",
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.309/1ffdfce5d85f01dc4efa3f2b5de298b01c83e99f8f620828840603a779025909.patch.bin",
+    "size": 118237046,
+    "sha256": "d9e0c909448086602fe4f98d893d0e040f17f5313ef3fb4f0d32f794ea073f42",
     "base": {
      "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.287/2fd7a5bb32295bfd2a71de9e71439532aa77184703a2dbb74ea4c6121e4a1453.bin",
      "size": 665825895,
@@ -2481,14 +2481,14 @@
   },
   {
    "path": "pack/root",
-   "size": 54538845,
-   "crc32": 2371951162,
-   "sha256": "e02f9fec54349ac994c266e4c83ecf39d4213e911077e29ee9e6c3ede1158017",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.308/e02f9fec54349ac994c266e4c83ecf39d4213e911077e29ee9e6c3ede1158017.bin",
+   "size": 54544420,
+   "crc32": 2522566096,
+   "sha256": "51d00b0d6fb813c27460b31d0e0d6639e686f8904ab13c42bc37a9f2371108f7",
+   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.309/51d00b0d6fb813c27460b31d0e0d6639e686f8904ab13c42bc37a9f2371108f7.bin",
    "blocks": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.308/e02f9fec54349ac994c266e4c83ecf39d4213e911077e29ee9e6c3ede1158017.blocks.json",
-    "size": 2029,
-    "sha256": "65aaf8f9656496db6170b61f77f078114c086646951a6b44da0c68a82784e99f"
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.309/51d00b0d6fb813c27460b31d0e0d6639e686f8904ab13c42bc37a9f2371108f7.blocks.json",
+    "size": 2030,
+    "sha256": "2fc82ef6b297ae680922e405d05b0a409d16c82dec79fee0bf4c9de4b1e099b7"
    }
   },
   {
