@@ -1,5 +1,5 @@
 {
- "version": "1.0.315",
+ "version": "1.0.316",
  "base_url": "",
  "dirs": [
   "D3D12",
@@ -2495,14 +2495,28 @@
   },
   {
    "path": "pack/root",
-   "size": 54587523,
-   "crc32": 2921917002,
-   "sha256": "29381ca72e99f216a3daf63832e57f3eefee11d017e4c254937c3482a8a6b93d",
-   "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.315/29381ca72e99f216a3daf63832e57f3eefee11d017e4c254937c3482a8a6b93d.bin",
+   "size": 54587595,
+   "crc32": 2574715969,
+   "sha256": "0962c289fe818d08f02a41f0acdfea7e5ab8d9d74615722cdbb1fa0fc1b9283b",
    "blocks": {
-    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.315/29381ca72e99f216a3daf63832e57f3eefee11d017e4c254937c3482a8a6b93d.blocks.json",
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.316/0962c289fe818d08f02a41f0acdfea7e5ab8d9d74615722cdbb1fa0fc1b9283b.blocks.json",
     "size": 1986,
-    "sha256": "bd4bba423de0e40ae10c73d046a8f74f8f79e0659fdd16010925f0c42e9a624a"
+    "sha256": "cb8346098ec51c98ea7202ee235dd87bccb6f14205378a16fc4d66f4ed3f9e55"
+   },
+   "patch": {
+    "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.316/0962c289fe818d08f02a41f0acdfea7e5ab8d9d74615722cdbb1fa0fc1b9283b.patch.bin",
+    "size": 1492967,
+    "sha256": "15f7306605d6e4760e25c7ae20adec1dfa03218e0eef2651a4c1c889f0150794",
+    "base": {
+     "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.315/29381ca72e99f216a3daf63832e57f3eefee11d017e4c254937c3482a8a6b93d.bin",
+     "size": 54587523,
+     "sha256": "29381ca72e99f216a3daf63832e57f3eefee11d017e4c254937c3482a8a6b93d",
+     "blocks": {
+      "url": "https://github.com/erotics1/cd2-updates/releases/download/pegaso-1.0.315/29381ca72e99f216a3daf63832e57f3eefee11d017e4c254937c3482a8a6b93d.blocks.json",
+      "size": 1986,
+      "sha256": "bd4bba423de0e40ae10c73d046a8f74f8f79e0659fdd16010925f0c42e9a624a"
+     }
+    }
    }
   },
   {
